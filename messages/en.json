@@ -1,0 +1,28 @@
+{
+  "HomePage": {
+    "title": "E-commerce Insights",
+    "overview": "Overview",
+    "portfolioPerformance": "Portfolio Performance",
+    "websiteAnalysis": "Website Analysis",
+    "dateRange": "Date Range",
+    "dateGrouping": "Date Grouping",
+    "overallBusinessHealth": "Overall Business Health",
+    "businessHealthDescription": "Business KPIs look strong based on the consistent MoM revenue growth following the growth in the number of orders.",
+    "revenueAndOrders": "Revenue and Orders Over Time",
+    "revenue": "Revenue",
+    "orders": "Orders",
+    "revenuePerQuarter": "Revenue per Quarter",
+    "previousQuarter": "vs. previous quarter",
+    "vsQ12025": "vs. Q1 2025",
+    "revenueGoalQuarter": "Revenue Goal for This Quarter",
+    "goal": "Goal",
+    "deeperDive": "Deeper Dive",
+    "deeperDiveDescription": "Widget and Gizmo are our leading products, generating the most revenue and orders.",
+    "totalOrdersByCategory": "Total Orders by Product Category",
+    "vendor": "Vendor",
+    "total": "Total",
+    "revenueByCategory": "Revenue by Product Category",
+    "productCategory": "Product Category",
+    "selections": "4 selections"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "HomePage": {
+    "title": "Elektron Ticarət Analitikası",
+    "overview": "Ümumi Baxış",
+    "portfolioPerformance": "Portfolio Performansı",
+    "websiteAnalysis": "Veb Sayt Analizi",
+    "dateRange": "Tarix Aralığı",
+    "dateGrouping": "Tarix Qruplaşdırılması",
+    "overallBusinessHealth": "Ümumi Biznes Vəziyyəti",
+    "businessHealthDescription": "Biznes göstəriciləri sifarişlərin artması ilə birlikdə aylıq gəlir artımına əsasən yaxşı görünür.",
+    "revenueAndOrders": "Vaxt üzrə Gəlir və Sifarişlər",
+    "revenue": "Gəlir",
+    "orders": "Sifarişlər",
+    "revenuePerQuarter": "Rüblük Gəlir",
+    "previousQuarter": "əvvəlki rüblə müqayisədə",
+    "vsQ12025": "2025-ci ilin I rübü ilə müqayisədə",
+    "revenueGoalQuarter": "Bu Rüb üçün Gəlir Hədəfi",
+    "goal": "Hədəf",
+    "deeperDive": "Ətraflı Analiz",
+    "deeperDiveDescription": "Widget və Gizmo məhsulları ən çox gəlir və sifariş gətirən məhsullardır.",
+    "totalOrdersByCategory": "Kateqoriya üzrə Ümumi Sifarişlər",
+    "vendor": "Satıcı",
+    "total": "Cəmi",
+    "revenueByCategory": "Kateqoriya üzrə Gəlir",
+    "productCategory": "Məhsul Kateqoriyası",
+    "selections": "4 seçim"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "HomePage": {
+    "title": "Аналитика электронной коммерции",
+    "overview": "Обзор",
+    "portfolioPerformance": "Эффективность портфеля",
+    "websiteAnalysis": "Анализ веб-сайта",
+    "dateRange": "Диапазон дат",
+    "dateGrouping": "Группировка по датам",
+    "overallBusinessHealth": "Общее состояние бизнеса",
+    "businessHealthDescription": "Ключевые показатели бизнеса выглядят хорошо благодаря стабильному ежемесячному росту выручки и увеличению количества заказов.",
+    "revenueAndOrders": "Выручка и заказы по времени",
+    "revenue": "Выручка",
+    "orders": "Заказы",
+    "revenuePerQuarter": "Выручка за квартал",
+    "previousQuarter": "по сравнению с предыдущим кварталом",
+    "vsQ12025": "по сравнению с I кварталом 2025",
+    "revenueGoalQuarter": "Цель по выручке на этот квартал",
+    "goal": "Цель",
+    "deeperDive": "Детальный анализ",
+    "deeperDiveDescription": "Widget и Gizmo являются ведущими продуктами по выручке и количеству заказов.",
+    "totalOrdersByCategory": "Общее количество заказов по категориям",
+    "vendor": "Поставщик",
+    "total": "Всего",
+    "revenueByCategory": "Выручка по категориям товаров",
+    "productCategory": "Категория товара",
+    "selections": "4 выбранных"
+  }
+}
